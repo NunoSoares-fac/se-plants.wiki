@@ -12,6 +12,21 @@ Através do RaspberryPi, os dados monitorizados de cada planta também serão au
 
 ![image](https://user-images.githubusercontent.com/61277995/170240519-10bdaf73-f1e2-4fec-a234-8fb79527486d.png)
 
+#Estado de desenvolvimento
+
+#Etapas
+
+## Montagem do hardware
+Nesta fase montamos todos os sensores no arduino, temperatura/humidade (DHT22), luminusidade (LDR) e oolocamos nas plantas para perceber quais são os valores habituais e eventuais thresholds a serem definidos no futuro. 
+
+## Codigo Arduino
+Neste componente foi desenvolvido o código para ler os valores dos sensores montados no arduíno bem como a parte que envia as mensagens UDP por WI-FI com estes valores para o servidor que está á escuta no Raspberry PI. 
+
+## Servidor no Raspberry PI
+No RPi foi desenvolvido um servidor em nodejs que recebe as mensagens vindas do arduíno, guardando os valores atuais num ficheiro json, valores estes que serão usados para fazer o tweet
+
+## App Android
+No Android foi feita uma interface que mostra os valores atuais de cada planta, uma página que permite alterar os valores de threshold para os quais os atuadores vão ligar, bem como uma página que permitirá ligar cada atuador.
 
 
 
