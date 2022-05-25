@@ -27,6 +27,7 @@ No RPi foi desenvolvido um servidor em nodejs que recebe as mensagens vindas do 
 No Android foi feita uma interface que mostra os valores atuais de cada planta, uma página que permite alterar os valores de threshold para os quais os atuadores vão ligar, bem como uma página que permitirá ligar cada atuador.
 
 #Estado de desenvolvimento
+
 ### 17 Maio
 Nesta fase tinhamos a parte do hardware montada bem como o servidor do Raspberry Pi pronto para receber comunicações, estando de acordo com a timeline prevista. 
 Da parte do Android ainda não temos nada desenvolvido, constituindo a parte do projeto que está atrasada em relação ao previsto. Este atraso deveu-se em parte á semana académica, com a maior parte dos membros do grupo a ficarem doentes, o que impossibilitou o trabalho presencial, essencial nesta fase.
