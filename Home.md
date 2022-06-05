@@ -1,4 +1,7 @@
-Welcome to the se-plants wiki!
+# Resumo
+
+Neste repositório encontra-se a implementação do projeto "Watering From Twitter", desenvolvido pelo grupo 6 de Sistema Embutidos (FCUP 2021/2022).
+A implementação de cada um dos sistemas encontram-se em branches próprios. O branch 'main' não contém código.
 
 # Descrição e Objetivos do Projeto
 
