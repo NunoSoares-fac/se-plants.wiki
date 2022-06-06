@@ -81,6 +81,15 @@ Por outro lado, o utilizador pode modificar qualquer um dos thresholds (o botão
 Apenas é possível ver os dados de uma planta de cada vez. Para ver os dados da outra planta, deve-se usar o botão “Change Plant”. Esta alteração é apenas no lado do cliente! Os nomes das plantas estão hardcoded, assim como o hostname do servidor.
 O projeto partiu de um template fornecido pelo IDE, mas ao acrescentar a library externa do RestAssured, a compilação falhava. Tivemos de acrescentar algumas configurações no ficheiro de compilação Gradle do projeto. Porém, não foi suficiente, pois mais tarde encontrámos novos problemas ao utilizar a biblioteca do RestAssured, pelo que tivemos de reimplementar os pedidos REST utilizando código nativo Java. Para além disso, sem causa aparente, o debug através do IDE tornou-se impossível, porque era sempre levantada a exceção “DeadSystemException”. Testámos sempre  a aplicação num emulador no IDE com a versão 32 da API do Android.
 
+# Resultados
+
+Quantos aos resultados do trabalho, conseguimos criar uma "smart plant" com sucesso, capaz de publicar o estado no Twitter com a periodicidade programada.
+O estado de cada planta está a ser publicado no Twitter a cada 10 segundos, de forma a podermos demonstrar a funcionalidade do sistema, no entanto, para um caso de uso normal, este valor deve ser aumentado de forma a não sobrecarregar a conta da planta com informações redundantes.
+Um extra que conseguimos obter foi também a publicação de um Tweet quando se altera algum dos thresholds ou dos atuadores, indicando o valor antigo e o novo valor.
+Todos os tweets feitos podem ser consultados na seguinte conta: https://twitter.com/BeepBopPlant 
+
+
+
 
 
 
