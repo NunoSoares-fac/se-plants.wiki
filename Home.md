@@ -16,6 +16,24 @@ Os dados monitorizados de cada planta também serão automaticamente “tweetado
 
 ![image](https://user-images.githubusercontent.com/61277995/170240519-10bdaf73-f1e2-4fec-a234-8fb79527486d.png)
 
+#Estado de desenvolvimento
+
+### 17 Maio
+Nesta fase tinhamos a parte do hardware montada bem como o servidor do Raspberry Pi pronto para receber comunicações, estando de acordo com a timeline prevista. 
+Da parte do Android ainda não temos nada desenvolvido, constituindo a parte do projeto que está atrasada em relação ao previsto. Este atraso deveu-se em parte á semana académica, com a maior parte dos membros do grupo a ficarem doentes, o que impossibilitou o trabalho presencial, essencial nesta fase.
+Nas próximas semanas iremos interligar os sistemas e avançar com a parte do Android.
+
+### 30 Maio
+Nesta fase, o software para Arduíno e RaspberryPi já se encontra finalizado, seguindo-se os testes de ligação.
+A parte do Android está em início de desenvolvimento e irá receber atenção total por parte do grupo durante os próximos dias.
+
+### 04 junho
+Nesta fase já conseguimos concluir todos os objetivos propostos no início do projeto. No entanto iremos trabalhar em alguns objetivos adicionais para melhorar o sistema, entre os quais a possibilidade de registar no twitter a mudança de thresholds ou dos atuadores.
+
+# Principais dificuldades
+A dificuldade principal deu-se no desenvolvimento da aplicação Android. Uma vez que não possuímos experiência no Android Studio tivemos de usar algum do tempo previsto para estudar esta tecnologia. No entanto conseguimos recuperar esse tempo e desenvolver a aplicação como estava previsto.
+
+
 # Desenvolvimentos
 
 ## Montagem do hardware
@@ -64,12 +82,6 @@ Apenas é possível ver os dados de uma planta de cada vez. Para ver os dados da
 O projeto partiu de um template fornecido pelo IDE, mas ao acrescentar a library externa do RestAssured, a compilação falhava. Tivemos de acrescentar algumas configurações no ficheiro de compilação Gradle do projeto. Porém, não foi suficiente, pois mais tarde encontrámos novos problemas ao utilizar a biblioteca do RestAssured, pelo que tivemos de reimplementar os pedidos REST utilizando código nativo Java. Para além disso, sem causa aparente, o debug através do IDE tornou-se impossível, porque era sempre levantada a exceção “DeadSystemException”. Testámos sempre  a aplicação num emulador no IDE com a versão 32 da API do Android.
 
 
-#Estado de desenvolvimento
-
-### 17 Maio
-Nesta fase tinhamos a parte do hardware montada bem como o servidor do Raspberry Pi pronto para receber comunicações, estando de acordo com a timeline prevista. 
-Da parte do Android ainda não temos nada desenvolvido, constituindo a parte do projeto que está atrasada em relação ao previsto. Este atraso deveu-se em parte á semana académica, com a maior parte dos membros do grupo a ficarem doentes, o que impossibilitou o trabalho presencial, essencial nesta fase.
-Nas próximas semanas iremos interligar os sistemas e avançar com a parte do Android.
 
 
 
